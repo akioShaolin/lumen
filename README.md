@@ -53,4 +53,4 @@ Próximas etapas: teste de captura/lifecycle/acessibilidade no Samsung M55 ou ou
 
 ## Licença
 
-Recomenda-se MIT ou Apache-2.0 para o código original, a decidir pelo titular. Nenhuma licença do projeto nem identidade de proprietário foi declarada. Dependências e Gradle Wrapper mantêm suas próprias licenças. Nenhum commit, stage, push ou publicação foi realizado.
+O código e os ativos originais do projeto são distribuídos sob a [licença MIT](LICENSE). Copyright (c) 2026 Pedro Akio Sakuma. Dependências e Gradle Wrapper mantêm suas próprias licenças; os anexos de referência não estão abrangidos por esta licença.

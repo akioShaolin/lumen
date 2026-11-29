@@ -1,5 +1,9 @@
 # Histórico
 
+## Não lançado
+
+- Licença MIT adotada para o código e os ativos originais. Copyright (c) 2026 Pedro Akio Sakuma.
+
 ## 0.2.0 — 27/10/2026
 
 - Status curtos com detalhes separados e regiões de texto dimensionadas para evitar deslocamentos entre quadros.
